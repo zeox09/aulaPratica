@@ -1,0 +1,32 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/ClientSide/css.css to edit this template
+*/
+/* 
+    Created on : 23 oct 2025, 10:15:25 a.m.
+    Author     : JORGE
+*/
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+#container{
+    width: 800px;
+    height: 900px;
+}
+#tittle-form{
+    background: black;
+    color:white;
+    text-align: center;
+}
+
+
+.col-6 {
+
+}
